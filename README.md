@@ -1,7 +1,7 @@
 # Jonathan HENRY · Data Analyst @ Lilly France
 
 > 🎓 Master Data Analytics & Marketing Digital — EMLV–IIM  
-> 🔜 Mastère Data Engineer & IA — Efrei Paris since september 2026  
+> 🔜 MSc Data Engineer & IA — Efrei Paris since september 2026  
 
 ---
 
